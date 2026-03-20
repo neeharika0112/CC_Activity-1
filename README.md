@@ -1,1 +1,3 @@
-# CC_Lab_7
+# CC Activity 1
+
+Partitioning Lab
